@@ -1,6 +1,6 @@
 # Template file for 'xdebug8.5'
 pkgname=xdebug8.5
-version=3.5.1
+version=3.5.3
 revision=1
 build_style=gnu-configure
 configure_args="--with-php-config=/usr/bin/php-config8.5"
@@ -12,7 +12,7 @@ license="PHP-3.0"
 homepage="http://xdebug.org"
 changelog="https://xdebug.org/updates"
 distfiles="http://xdebug.org/files/xdebug-${version}.tgz"
-checksum=0f26849a5edf3d9120edc100219854599d54f923a8a4d1cb4fe4403520e49678
+checksum=f073de91bea046106abf4d6071c963ea71e58571df6ce58948ceca89d121cb2d
 
 pre_configure() {
 	phpize8.5
