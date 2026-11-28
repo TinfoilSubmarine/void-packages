@@ -6,7 +6,7 @@ build_style=gnu-configure
 configure_args="--with-imagick=${XBPS_CROSS_BASE}/usr \
  --with-php-config=/usr/bin/php-config8.6"
 hostmakedepends="php8.6-devel autoconf pkg-config"
-makedepends="php8.6-devel pcre2-devel libmagick-devel"
+makedepends="php8.6-devel pcre2-devel libmagick-devel libxml2-devel"
 depends="php8.6"
 short_desc="Provides a PHP wrapper to the ImageMagick library"
 maintainer="Joel Beckmeyer <joel@beckmeyer.us>"
