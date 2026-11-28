@@ -1,6 +1,6 @@
 # Template file for 'php8.5-mongodb'
 pkgname=php8.5-mongodb
-version=2.3.1
+version=2.5.9
 revision=1
 build_style=gnu-configure
 configure_args="--with-php-config=/usr/bin/php-config8.5"
@@ -13,7 +13,7 @@ license="Apache-2.0"
 homepage="https://pecl.php.net/package/mongodb"
 changelog="https://pecl.php.net/package-changelog.php?package=mongodb"
 distfiles="https://pecl.php.net/get/mongodb-$version.tgz"
-checksum=2738972432d36c370fde3c76c208c31bd5a7a0afc4a7705874f92f322f3d2786
+checksum=9ecf4f6005e1adbb0e5c59c55ff2e9c8347983060aac472043ee3b8570e816f3
 
 pre_configure() {
 	phpize8.5
