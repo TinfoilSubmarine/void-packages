@@ -1,6 +1,6 @@
 # Template file for 'firefly-iii'
 pkgname=firefly-iii
-version=6.7.15
+version=6.7.17
 revision=1
 conf_files="/etc/webapps/firefly-iii/firefly-iii.conf"
 depends="php8.5 php8.5-intl php8.5-sodium php8.5-gd"
@@ -10,7 +10,7 @@ license="AGPL-3.0-or-later"
 homepage="https://github.com/firefly-iii/firefly-iii"
 changelog="https://raw.githubusercontent.com/firefly-iii/firefly-iii/main/changelog.md"
 distfiles="https://github.com/firefly-iii/firefly-iii/releases/download/v${version}/FireflyIII-v${version}.tar.gz"
-checksum=cd893dd32e035e72d36bd981aab88a02effc6e1385baf787bfe35a4d9996c153
+checksum=7626e87d912f93ac110f546259fa83c0e74d9b2eb175e978f09b941b6f77d421
 ignore_elf_dirs=/usr/share/webapps/firefly-iii
 make_dirs="/var/lib/firefly-iii/storage 0750 _phpfpm _phpfpm
  /var/lib/firefly-iii/storage/app/public 0750 _phpfpm _phpfpm
