@@ -1,6 +1,6 @@
 # Template file for 'firefly-iii-data-importer'
 pkgname=firefly-iii-data-importer
-version=2.3.8
+version=2.3.12
 revision=1
 wrksrc="data-importer-${version}"
 conf_files="/etc/webapps/firefly-iii-data-importer/data-importer.conf"
@@ -11,7 +11,7 @@ license="AGPL-3.0-or-later"
 homepage="https://github.com/firefly-iii/data-importer"
 changelog="https://raw.githubusercontent.com/firefly-iii/data-importer/main/changelog.md"
 distfiles="https://github.com/firefly-iii/data-importer/releases/download/v${version}/DataImporter-v${version}.tar.gz"
-checksum=ee2a499d9fc3886c0ebbcc53372d61ec8d6c4bcc18a126defa860f0308f351ce
+checksum=cb7f20e6ea0698725a92652b6eccc23c7f7e7cdc68e7a8bf19adf2f5aba4e073
 ignore_elf_dirs=/usr/share/webapps/firefly-iii-data-importer
 make_dirs="/var/lib/firefly-iii-data-importer/storage/app/public 0750 _phpfpm _phpfpm
  /var/lib/firefly-iii-data-importer/storage/configurations 0750 _phpfpm _phpfpm
